@@ -8,6 +8,10 @@ Those payloads never show up in the [[Stream]] — one request would bury a
 hundred log lines — and the local API leaves them out of its default listing for
 the same reason, though `get_ray_event` still returns one by id.
 
+The Cache tab, the authenticated-user card and the Mail tab need
+`net-os/laravel-netos-debug` **0.2 or later**: debugbar leaves those collectors
+off, and the package is what turns them on.
+
 ## The list
 
 The last 100 requests, newest first. Search matches the method and the path; the
@@ -36,7 +40,8 @@ which a receiver cannot arrange on its own.
 | Events | Every event with its listeners, repeats folded into a count |
 | Request | Response headers, session and authenticated user |
 | Cache | Hits, misses, writes and forgets, per key and store |
-| Mail, Jobs | Placeholders; those collectors are not read yet |
+| Mail | Every message sent, with recipients and body; HTML is shown as source, never rendered |
+| Jobs | A placeholder; that collector is not read yet |
 
 Durations are whole milliseconds, switching to seconds past 1000 ms, everywhere.
 
