@@ -15,6 +15,8 @@ does.
 - **[[Tools]]** — run artisan commands, tail the logs, and check the search
   indexes against the database.
 
+**Cmd-F** focuses the search box belonging to whatever is on screen.
+
 ## Working with it
 
 - **[[MCP server]]** — let a Claude Code session read payloads itself.

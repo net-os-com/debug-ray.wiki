@@ -51,6 +51,15 @@ snippet's own line number too.
 
 `EXPLAIN` is not run here; that belongs to the [[Requests]] view.
 
+## Finding things in the output
+
+**Find in output** marks every occurrence and opens the branches holding one,
+so a hit buried in a collapsed model comes into view. Enter walks the matches
+and shift-enter walks back; the pane scrolls to whichever one you are on.
+
+Clearing the box puts the tree back exactly as you had collapsed it — the
+search borrows the shape, it does not take it over.
+
 ## Snippets
 
 Saved in the app's user data, not in your project, so they follow you across
@@ -59,6 +68,12 @@ snippet did rather than what you called it.
 
 Drafts are not saved. What is on disk is what you saved, so the dot next to a
 name means the same thing after a restart as it did before.
+
+Each snippet remembers the container and tenant it was written against, so
+opening one puts you back where it ran. The container is stored by name rather
+than by id, because every `docker compose up` mints new ids. A snippet with no
+stored tenant falls back to Central instead of inheriting the last one you
+used: a leftover tenant means querying the wrong database.
 
 ## Class-name completion
 

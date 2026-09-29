@@ -44,7 +44,8 @@ hour, which for a tail you left open reads as the logs having gone quiet.
 
 ## Scout
 
-What the database holds, next to what the search engine has, per model.
+What the database holds, next to what the search engine has, per model. The
+panel picks a tenant and checks as soon as you open it.
 
 Under multi-database tenancy both sides are per tenant — the rows live in that
 tenant's database and the index name is derived from it — so the tenant picker
@@ -61,5 +62,7 @@ Two things the numbers would otherwise get wrong:
   difference at all. Neither count is wrong; they are simply not counting the
   same thing.
 
-A model whose table is missing in that tenant reports that, rather than
-disappearing from the list.
+A model whose table is missing on the chosen connection reports that rather
+than disappearing from the list, and the count of such rows is stated above the
+table. On the central connection of a multi-database application that will be
+most of them, which is why the panel does not start there.
